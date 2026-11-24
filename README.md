@@ -14,8 +14,8 @@ Proyek aplikasi layanan antrean kampus untuk membantu proses pengelolaan antrean
 Belum tersedia.
 
 ## Aturan Kerja Tim
-1.
- Setiap anggota menggunakan akun GitHub masing-masing.
+1. 
+Setiap anggota menggunakan akun GitHub masing-masing.
 2. Setiap perubahan harus melalui commit.
 3. Jangan mengunggah file rahasia.
 4. Lakukan pull sebelum push.
