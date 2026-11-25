@@ -9,6 +9,7 @@ Proyek aplikasi layanan antrean kampus untuk membantu proses pengelolaan antrean
 |---|---|---|---|
 | Rindi Hidayat | 240131199 | Yukii969 | Ketua |
 | Siti Aisyah | 240131206 | acaaisya | Anggota |
+| Hamudi | 240131033| hamudi121 | Anggota |
 
 ## Petunjuk Menjalankan
 Belum tersedia.
