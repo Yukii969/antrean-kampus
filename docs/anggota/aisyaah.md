@@ -1,0 +1,4 @@
+# Profil Mahasiswa 2
+Nama: Siti Aisyah
+Peran: anggota
+Hal yang ingin dipelajari: Git branching dan kolaborasi DevOps.
