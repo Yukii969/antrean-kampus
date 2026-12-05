@@ -14,7 +14,7 @@ Proyek aplikasi layanan antrean kampus untuk membantu proses pengelolaan antrean
 | Muhammad Ridwan | 240131174| duanmuhammad90 | Anggota |
 
 ## Petunjuk Menjalankan
-Belum tersedia.
+Belum tersedia..
 
 ## Aturan Kerja Tim
 1. Setiap anggota menggunakan akun GitHub masing-masing.
